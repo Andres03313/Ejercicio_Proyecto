@@ -1,5 +1,5 @@
 asgiref==3.11.1
-Django==6.0.4
+Django>=6.0.4,<6.1
 pillow==12.2.0
 sqlparse==0.5.5
 tzdata==2026.1
@@ -11,6 +11,7 @@ python-dotenv==1.2.2
 rank-bm25==0.2.2
 psycopg2-binary==2.9.10
 PyMySQL==1.2.0
+
 # ── Dependencias de Seguridad ────────────────────────────
 argon2-cffi==25.1.0
 cryptography==45.0.3
